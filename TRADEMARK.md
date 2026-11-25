@@ -1,6 +1,6 @@
 # Evergreen Programsoft Trademarking License | MoonOS™
 ___
-*This trademarking is non-legal. and covers the use of the trademarking of MoonOS.*
+*This trademarking is non-legal but is binding, and covers the use of the trademarking of MoonOS.*
 ___
 ## 1. Ownership
 The "MoonOS" name, wordmark, and associated logos (collectively, the "Marks") are trademarks owned exclusively by the MoonOS project authors (evergreen-real). 
