@@ -2,4 +2,5 @@
 To Run The QEMU
 ===============
 
-Use [qemu-system-i386 -drive format=raw,file=boot.bin -display none -monitor stdio -no-reboot -no-shutdown]
+Use [qemu-system-i386 -drive format=raw,file=boot.bin -display none -monitor stdio -no-reboot -no-shutdown],
+then run [websockify --web=/usr/share/novnc/ 6081 localhost:5902]
